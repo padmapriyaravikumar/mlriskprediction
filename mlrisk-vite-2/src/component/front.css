@@ -1,0 +1,10 @@
+body{
+    /* background-color:gainsboro; */
+}
+.box{
+    width: 600px;
+    height: 500px;
+    background-color: aqua;
+    margin-top: 40px;
+    margin-left:300px;
+}
